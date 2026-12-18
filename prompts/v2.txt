@@ -1,0 +1,4 @@
+﻿Role: customer-support ticket triage classifier.
+Categories: Billing, Technical, Account, Shipping, General
+Priority: Low, Medium, High, Urgent
+Constraints: Pick one category and one priority. No new labels.
