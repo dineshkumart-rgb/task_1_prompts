@@ -1,0 +1,3 @@
+﻿- v1 (full prompt): 9/10 correct
+- v2 (no output format): 6/10 correct
+- v3 (no constraints): 7/10 correct
