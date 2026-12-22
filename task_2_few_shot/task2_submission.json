@@ -1,0 +1,262 @@
+{
+  "prompt_version": "v1.0",
+  "temperature": 0,
+  "json_mode": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "candidate_name": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "skills": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "skill": {
+              "type": "string"
+            },
+            "evidence": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "skill",
+            "evidence"
+          ]
+        }
+      },
+      "years_of_experience": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "education": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "strengths": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "gaps": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "candidate_name",
+      "skills",
+      "years_of_experience",
+      "education",
+      "strengths",
+      "gaps"
+    ]
+  },
+  "system_prompt": "Role: Resume data extractor.\nTask: Extract candidate_name, skills (with exact evidence quote), years_of_experience, education, strengths, and gaps.\nOutput format: Strict JSON matching the schema.\nConstraints: Never invent facts. Use null or [] when missing.",
+  "manual_check_3_resumes_errors": {
+    "resume_1": 1,
+    "resume_4": 0,
+    "resume_8": 1
+  },
+  "total_manual_errors": 2,
+  "results_8_resumes": [
+    {
+      "id": 1,
+      "extracted": {
+        "candidate_name": "Arun Kumar",
+        "skills": [
+          {
+            "skill": "Python",
+            "evidence": "Arun Kumar. 5 yrs exp. Python, SQL. B.Sc CS."
+          },
+          {
+            "skill": "SQL",
+            "evidence": "Arun Kumar. 5 yrs exp. Python, SQL. B.Sc CS."
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "Python",
+          "SQL"
+        ],
+        "gaps": [
+          "years_of_experience or education not parsed by mock"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "extracted": {
+        "candidate_name": "Priya S",
+        "skills": [
+          {
+            "skill": "React",
+            "evidence": "Priya S. Fresher. React, Node.js. B.Tech IT."
+          },
+          {
+            "skill": "Node.js",
+            "evidence": "Priya S. Fresher. React, Node.js. B.Tech IT."
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "React",
+          "Node.js"
+        ],
+        "gaps": [
+          "years_of_experience or education not parsed by mock"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "extracted": {
+        "candidate_name": "Karthik",
+        "skills": [
+          {
+            "skill": "AWS",
+            "evidence": "Karthik. 3 years experience in AWS and Docker."
+          },
+          {
+            "skill": "Docker",
+            "evidence": "Karthik. 3 years experience in AWS and Docker."
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "AWS",
+          "Docker"
+        ],
+        "gaps": [
+          "years_of_experience or education not parsed by mock"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "extracted": {
+        "candidate_name": null,
+        "skills": [],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [],
+        "gaps": [
+          "Empty resume text"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "extracted": {
+        "candidate_name": "Meena R",
+        "skills": [
+          {
+            "skill": "PyTorch",
+            "evidence": "Meena R. 7 yrs ML Engineer. PyTorch, NLP. M.Tech."
+          },
+          {
+            "skill": "NLP",
+            "evidence": "Meena R. 7 yrs ML Engineer. PyTorch, NLP. M.Tech."
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "PyTorch",
+          "NLP"
+        ],
+        "gaps": [
+          "years_of_experience or education not parsed by mock"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "extracted": {
+        "candidate_name": "Vijay",
+        "skills": [
+          {
+            "skill": "Excel",
+            "evidence": "Vijay. Data Analyst, Excel, Tableau. 2 yrs."
+          },
+          {
+            "skill": "Tableau",
+            "evidence": "Vijay. Data Analyst, Excel, Tableau. 2 yrs."
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "Excel",
+          "Tableau"
+        ],
+        "gaps": [
+          "years_of_experience or education not parsed by mock"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "extracted": {
+        "candidate_name": "Divya",
+        "skills": [
+          {
+            "skill": "Selenium",
+            "evidence": "Divya. QA Tester, Selenium. 4 yrs. B.E."
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "Selenium"
+        ],
+        "gaps": [
+          "years_of_experience or education not parsed by mock"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "extracted": {
+        "candidate_name": "Rahul",
+        "skills": [
+          {
+            "skill": "SQL",
+            "evidence": "Rahul. Backend dev, FastAPI, PostgreSQL."
+          },
+          {
+            "skill": "FastAPI",
+            "evidence": "Rahul. Backend dev, FastAPI, PostgreSQL."
+          },
+          {
+            "skill": "PostgreSQL",
+            "evidence": "Rahul. Backend dev, FastAPI, PostgreSQL."
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "SQL",
+          "FastAPI"
+        ],
+        "gaps": [
+          "years_of_experience or education not parsed by mock"
+        ]
+      }
+    }
+  ]
+}
