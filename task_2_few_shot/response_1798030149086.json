@@ -1,0 +1,19 @@
+{
+  "request_id": "d05d9e9f",
+  "candidate_name": "Unknown Candidate",
+  "score": 100,
+  "matched_skills": [
+    "docker",
+    "fastapi",
+    "git",
+    "python",
+    "sql"
+  ],
+  "missing_skills": [],
+  "reasoning": "Matched 5/5 required skills for req d05d9e9f.",
+  "token_usage": {
+    "prompt_tokens": 40,
+    "completion_tokens": 120
+  },
+  "estimated_cost_usd": 0.0004
+}
