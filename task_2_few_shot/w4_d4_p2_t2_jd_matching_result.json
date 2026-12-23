@@ -1,0 +1,394 @@
+{
+  "rankings": {
+    "Python Developer": [
+      {
+        "file": "resume_01.txt",
+        "candidate_name": "Dinesh Kumar",
+        "role": "Python Developer",
+        "score": 60,
+        "keyword_score": 60,
+        "matched_skills": [
+          "git",
+          "python",
+          "sql"
+        ],
+        "missing_skills": [
+          "docker",
+          "fastapi"
+        ],
+        "reasoning": "Matched 3/5 core skills for Python Developer."
+      },
+      {
+        "file": "resume_02.txt",
+        "candidate_name": "Priya S",
+        "role": "Python Developer",
+        "score": 20,
+        "keyword_score": 20,
+        "matched_skills": [
+          "sql"
+        ],
+        "missing_skills": [
+          "docker",
+          "fastapi",
+          "git",
+          "python"
+        ],
+        "reasoning": "Matched 1/5 core skills for Python Developer."
+      },
+      {
+        "file": "resume_03.txt",
+        "candidate_name": "Karthik R",
+        "role": "Python Developer",
+        "score": 20,
+        "keyword_score": 20,
+        "matched_skills": [
+          "docker"
+        ],
+        "missing_skills": [
+          "fastapi",
+          "git",
+          "python",
+          "sql"
+        ],
+        "reasoning": "Matched 1/5 core skills for Python Developer."
+      },
+      {
+        "file": "resume_04.txt",
+        "candidate_name": "Divya M",
+        "role": "Python Developer",
+        "score": 20,
+        "keyword_score": 20,
+        "matched_skills": [
+          "fastapi"
+        ],
+        "missing_skills": [
+          "docker",
+          "git",
+          "python",
+          "sql"
+        ],
+        "reasoning": "Matched 1/5 core skills for Python Developer."
+      },
+      {
+        "file": "resume_05.txt",
+        "candidate_name": "Arun K",
+        "role": "Python Developer",
+        "score": 20,
+        "keyword_score": 20,
+        "matched_skills": [
+          "python"
+        ],
+        "missing_skills": [
+          "docker",
+          "fastapi",
+          "git",
+          "sql"
+        ],
+        "reasoning": "Matched 1/5 core skills for Python Developer."
+      },
+      {
+        "file": "resume_07.txt",
+        "candidate_name": "Rohith N",
+        "role": "Python Developer",
+        "score": 20,
+        "keyword_score": 20,
+        "matched_skills": [
+          "python"
+        ],
+        "missing_skills": [
+          "docker",
+          "fastapi",
+          "git",
+          "sql"
+        ],
+        "reasoning": "Matched 1/5 core skills for Python Developer."
+      },
+      {
+        "file": "resume_06.txt",
+        "candidate_name": "Meena V",
+        "role": "Python Developer",
+        "score": 0,
+        "keyword_score": 0,
+        "matched_skills": [],
+        "missing_skills": [
+          "docker",
+          "fastapi",
+          "git",
+          "python",
+          "sql"
+        ],
+        "reasoning": "No core skills matched for Python Developer (needs manual review)."
+      },
+      {
+        "file": "scanned.pdf",
+        "candidate_name": "Scanned Resume",
+        "role": "Python Developer",
+        "score": 0,
+        "keyword_score": 0,
+        "matched_skills": [],
+        "missing_skills": [
+          "docker",
+          "fastapi",
+          "git",
+          "python",
+          "sql"
+        ],
+        "reasoning": "No core skills matched for Python Developer (needs manual review)."
+      }
+    ],
+    "Data Analyst": [
+      {
+        "file": "resume_02.txt",
+        "candidate_name": "Priya S",
+        "role": "Data Analyst",
+        "score": 60,
+        "keyword_score": 60,
+        "matched_skills": [
+          "pandas",
+          "power bi",
+          "sql"
+        ],
+        "missing_skills": [
+          "python",
+          "statistics"
+        ],
+        "reasoning": "Matched 3/5 core skills for Data Analyst."
+      },
+      {
+        "file": "resume_01.txt",
+        "candidate_name": "Dinesh Kumar",
+        "role": "Data Analyst",
+        "score": 40,
+        "keyword_score": 40,
+        "matched_skills": [
+          "python",
+          "sql"
+        ],
+        "missing_skills": [
+          "pandas",
+          "power bi",
+          "statistics"
+        ],
+        "reasoning": "Matched 2/5 core skills for Data Analyst."
+      },
+      {
+        "file": "resume_05.txt",
+        "candidate_name": "Arun K",
+        "role": "Data Analyst",
+        "score": 20,
+        "keyword_score": 20,
+        "matched_skills": [
+          "python"
+        ],
+        "missing_skills": [
+          "pandas",
+          "power bi",
+          "sql",
+          "statistics"
+        ],
+        "reasoning": "Matched 1/5 core skills for Data Analyst."
+      },
+      {
+        "file": "resume_07.txt",
+        "candidate_name": "Rohith N",
+        "role": "Data Analyst",
+        "score": 20,
+        "keyword_score": 20,
+        "matched_skills": [
+          "python"
+        ],
+        "missing_skills": [
+          "pandas",
+          "power bi",
+          "sql",
+          "statistics"
+        ],
+        "reasoning": "Matched 1/5 core skills for Data Analyst."
+      },
+      {
+        "file": "resume_03.txt",
+        "candidate_name": "Karthik R",
+        "role": "Data Analyst",
+        "score": 0,
+        "keyword_score": 0,
+        "matched_skills": [],
+        "missing_skills": [
+          "pandas",
+          "power bi",
+          "python",
+          "sql",
+          "statistics"
+        ],
+        "reasoning": "No core skills matched for Data Analyst (needs manual review)."
+      },
+      {
+        "file": "resume_04.txt",
+        "candidate_name": "Divya M",
+        "role": "Data Analyst",
+        "score": 0,
+        "keyword_score": 0,
+        "matched_skills": [],
+        "missing_skills": [
+          "pandas",
+          "power bi",
+          "python",
+          "sql",
+          "statistics"
+        ],
+        "reasoning": "No core skills matched for Data Analyst (needs manual review)."
+      },
+      {
+        "file": "resume_06.txt",
+        "candidate_name": "Meena V",
+        "role": "Data Analyst",
+        "score": 0,
+        "keyword_score": 0,
+        "matched_skills": [],
+        "missing_skills": [
+          "pandas",
+          "power bi",
+          "python",
+          "sql",
+          "statistics"
+        ],
+        "reasoning": "No core skills matched for Data Analyst (needs manual review)."
+      },
+      {
+        "file": "scanned.pdf",
+        "candidate_name": "Scanned Resume",
+        "role": "Data Analyst",
+        "score": 0,
+        "keyword_score": 0,
+        "matched_skills": [],
+        "missing_skills": [
+          "pandas",
+          "power bi",
+          "python",
+          "sql",
+          "statistics"
+        ],
+        "reasoning": "No core skills matched for Data Analyst (needs manual review)."
+      }
+    ]
+  },
+  "consistency_at_temp_0": [
+    {
+      "role": "Python Developer",
+      "file": "resume_01.txt",
+      "run_1_score": 60,
+      "run_2_score": 60,
+      "consistent": true
+    },
+    {
+      "role": "Python Developer",
+      "file": "resume_02.txt",
+      "run_1_score": 20,
+      "run_2_score": 20,
+      "consistent": true
+    },
+    {
+      "role": "Python Developer",
+      "file": "resume_03.txt",
+      "run_1_score": 20,
+      "run_2_score": 20,
+      "consistent": true
+    },
+    {
+      "role": "Python Developer",
+      "file": "resume_04.txt",
+      "run_1_score": 20,
+      "run_2_score": 20,
+      "consistent": true
+    },
+    {
+      "role": "Python Developer",
+      "file": "resume_05.txt",
+      "run_1_score": 20,
+      "run_2_score": 20,
+      "consistent": true
+    },
+    {
+      "role": "Python Developer",
+      "file": "resume_06.txt",
+      "run_1_score": 0,
+      "run_2_score": 0,
+      "consistent": true
+    },
+    {
+      "role": "Python Developer",
+      "file": "resume_07.txt",
+      "run_1_score": 20,
+      "run_2_score": 20,
+      "consistent": true
+    },
+    {
+      "role": "Python Developer",
+      "file": "scanned.pdf",
+      "run_1_score": 0,
+      "run_2_score": 0,
+      "consistent": true
+    },
+    {
+      "role": "Data Analyst",
+      "file": "resume_01.txt",
+      "run_1_score": 40,
+      "run_2_score": 40,
+      "consistent": true
+    },
+    {
+      "role": "Data Analyst",
+      "file": "resume_02.txt",
+      "run_1_score": 60,
+      "run_2_score": 60,
+      "consistent": true
+    },
+    {
+      "role": "Data Analyst",
+      "file": "resume_03.txt",
+      "run_1_score": 0,
+      "run_2_score": 0,
+      "consistent": true
+    },
+    {
+      "role": "Data Analyst",
+      "file": "resume_04.txt",
+      "run_1_score": 0,
+      "run_2_score": 0,
+      "consistent": true
+    },
+    {
+      "role": "Data Analyst",
+      "file": "resume_05.txt",
+      "run_1_score": 20,
+      "run_2_score": 20,
+      "consistent": true
+    },
+    {
+      "role": "Data Analyst",
+      "file": "resume_06.txt",
+      "run_1_score": 0,
+      "run_2_score": 0,
+      "consistent": true
+    },
+    {
+      "role": "Data Analyst",
+      "file": "resume_07.txt",
+      "run_1_score": 20,
+      "run_2_score": 20,
+      "consistent": true
+    },
+    {
+      "role": "Data Analyst",
+      "file": "scanned.pdf",
+      "run_1_score": 0,
+      "run_2_score": 0,
+      "consistent": true
+    }
+  ],
+  "fairness_note": [
+    "1. Automated resume scoring can penalize non-standard formatting, career gaps, or missing buzzwords.",
+    "2. Keyword matching may favor candidates who repeat JD terms over those with transferable skills.",
+    "3. Historical hiring data embedded in prompts or models can amplify past demographic or institutional bias.",
+    "4. A human recruiter should review borderline candidates, verify context from interviews, and use scores only as a triage aid."
+  ]
+}
