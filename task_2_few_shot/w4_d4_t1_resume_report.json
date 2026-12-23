@@ -1,0 +1,49 @@
+[
+  {
+    "file": "resume_01.txt",
+    "status": "ok",
+    "characters": 74,
+    "tokens": 18
+  },
+  {
+    "file": "resume_02.txt",
+    "status": "ok",
+    "characters": 70,
+    "tokens": 17
+  },
+  {
+    "file": "resume_03.txt",
+    "status": "ok",
+    "characters": 70,
+    "tokens": 17
+  },
+  {
+    "file": "resume_04.txt",
+    "status": "ok",
+    "characters": 79,
+    "tokens": 19
+  },
+  {
+    "file": "resume_05.txt",
+    "status": "ok",
+    "characters": 62,
+    "tokens": 15
+  },
+  {
+    "file": "resume_06.txt",
+    "status": "ok",
+    "characters": 71,
+    "tokens": 17
+  },
+  {
+    "file": "resume_07.txt",
+    "status": "ok",
+    "characters": 77,
+    "tokens": 19
+  },
+  {
+    "file": "scanned.pdf",
+    "status": "error",
+    "message": "Error - PyMuPDF (fitz) not installed"
+  }
+]
