@@ -29,20 +29,13 @@ RESUMES = [
     {"text": "Vijay P, 1 yr intern/junior in Git, Linux, Bash.", "expected": {"name": "Vijay P", "skills": ["Git", "Linux", "Bash"], "years_experience": 1}},
 ]
 
-# 2. Classification Prompts (v1, v2, v3)
-PROMPT_V1 = "Classify this ticket into Billing, Technical, or Account with priority: {ticket}"
+from pathlib import Path
 
-PROMPT_V2 = """Role: Support triage classifier.
-Task: Classify the ticket into category (Billing|Technical|Account) and priority (Low|Medium|High).
-Constraints: Return valid JSON only; no extra text.
-Output format: {"category": "...", "priority": "..."}
-Ticket: {ticket}"""
+PROMPT_V1 = Path("prompt_v1.txt").read_text(encoding="utf-8")
+PROMPT_V2 = Path("prompt_v2.txt").read_text(encoding="utf-8")
+PROMPT_V3 = Path("prompt_v3.txt").read_text(encoding="utf-8")
 
-PROMPT_V3 = PROMPT_V2 + """
-Examples:
-- "Invoice wrong" -> {"category": "Billing", "priority": "Medium"}
-- "500 error on API" -> {"category": "Technical", "priority": "High"}
-- "Reset password link" -> {"category": "Account", "priority": "Low"}"""
+
 
 
 def mock_classify(version: str, text: str) -> tuple[str, str]:
