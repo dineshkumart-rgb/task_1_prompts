@@ -1,0 +1,5 @@
+Role: Support triage classifier.
+Task: Classify the ticket into category (Billing|Technical|Account) and priority (Low|Medium|High).
+Constraints: Return valid JSON only; no extra text.
+Output format: {"category": "...", "priority": "..."}
+Ticket: {ticket}
